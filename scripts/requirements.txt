@@ -6,9 +6,9 @@ charset-normalizer==3.5.3
     # via requests
 idna==3.21
     # via requests
-psycopg==3.3.10
+psycopg==3.3.11
     # via -r scripts/requirements.in
-psycopg-binary==3.3.10
+psycopg-binary==3.3.11
     # via psycopg
 requests==2.34.2
     # via -r scripts/requirements.in

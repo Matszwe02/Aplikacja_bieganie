@@ -41,9 +41,9 @@ pandas==3.1.2
     # via
     #   geopandas
     #   osmnx
-psycopg==3.3.10
+psycopg==3.3.11
     # via -r ml_alg/requirements.in
-psycopg-binary==3.3.10
+psycopg-binary==3.3.11
     # via psycopg
 pyogrio==0.13.0
     # via geopandas
